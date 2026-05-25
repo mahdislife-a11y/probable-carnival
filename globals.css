@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&display=swap");
+@import "tailwindcss";
+
+:root {
+  --pb-cyan: #2BB8E8;
+  --pb-cyan-light: #5FCEF5;
+  --pb-cyan-dark: #1A9FCC;
+  --pb-dark: #0F1117;
+  --pb-dark-2: #1A1F2E;
+  --pb-bg: #FAFAF8;
+  --pb-surface: #FFFFFF;
+  --pb-muted: #64748B;
+  --pb-border: #E2E8F0;
+}
+
+@theme inline {
+  --color-pb-cyan: var(--pb-cyan);
+  --color-pb-cyan-light: var(--pb-cyan-light);
+  --color-pb-cyan-dark: var(--pb-cyan-dark);
+  --color-pb-dark: var(--pb-dark);
+  --color-pb-dark-2: var(--pb-dark-2);
+  --color-pb-bg: var(--pb-bg);
+  --color-pb-surface: var(--pb-surface);
+  --color-pb-muted: var(--pb-muted);
+  --color-pb-border: var(--pb-border);
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-body: "Outfit", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--pb-bg);
+  color: var(--pb-dark);
+  font-family: "Outfit", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Barlow Condensed", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
